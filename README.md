@@ -77,10 +77,5 @@ Performed SQL queries to answer real business questions:
 - Inventory weight distribution
 - Premium products with low discounts
 
-## ✅ Conclusion
-
-This project demonstrates the ability to clean, analyze, and extract business insights from real-world e-commerce data using SQL. It strengthened skills in data cleaning, exploratory data analysis (EDA), and business problem-solving, while providing hands-on experience with PostgreSQL and retail analytics.
-
----
 
 ⭐ If you found this project helpful, feel free to give it a star!
